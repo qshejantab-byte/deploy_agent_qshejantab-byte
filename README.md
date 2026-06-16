@@ -38,3 +38,7 @@ The script will:
 - Bundle the incomplete project directory into a .tar.gz archive named attendance_tracker_{name}_archive.tar.gz
 - Delete the incomplete directory to keep the workspace clean
 - Exit safely
+
+## Run-Through Video
+
+Watch the walkthrough video here: https://www.loom.com/share/805e56975e3a4076beab438ee044be4f
